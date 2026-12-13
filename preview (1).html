@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Islam Reda Salem | Computer Science Student Portfolio">
+<title>Islam Reda Salem | Portfolio</title>
+
+<style>
+:root {
+  --bg:#080d18;
+  --panel:#111a2b;
+  --text:#f2f5ff;
+  --muted:#a4b0c4;
+  --accent:#55b9ff;
+  --border:#263650;
+}
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html {scroll-behavior:smooth}
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit}
+.container {width:min(1100px,90%);margin:auto}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#080d18ed;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+nav {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.logo {
+  font-size:25px;
+  font-weight:900;
+  color:var(--accent);
+}
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:17px;
+  flex-wrap:wrap;
+}
+.nav-links a {
+  color:var(--muted);
+  font-size:13px;
+}
+.nav-links a:hover {color:var(--accent)}
+
+button,.btn {
+  border:0;
+  background:var(--accent);
+  color:#07111e;
+  padding:11px 17px;
+  border-radius:9px;
+  font-weight:bold;
+  cursor:pointer;
+  display:inline-block;
+}
+.btn-outline {
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+}
+.hero {
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  padding:80px 0;
+  background:
+  radial-gradient(ellipse at 80% 20%,#14345755,transparent 55%);
+}
+.hero-content {max-width:760px}
+.tag {
+  display:inline-block;
+  border:1px solid var(--border);
+  color:var(--accent);
+  padding:7px 14px;
+  border-radius:30px;
+  font-size:13px;
+  margin-bottom:22px;
+}
+h1 {
+  font-size:clamp(38px,7vw,68px);
+  line-height:1.15;
+  margin-bottom:22px;
+}
+h1 span {color:var(--accent)}
+.hero p {
+  color:var(--muted);
+  font-size:18px;
+  max-width:650px;
+}
+.actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+section {padding:75px 0}
+.section-title {
+  font-size:32px;
+  margin-bottom:10px;
+}
+.section-sub {
+  color:var(--muted);
+  margin-bottom:28px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.card {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:25px;
+  transition:.25s;
+}
+.card:hover {
+  transform:translateY(-4px);
+  border-color:var(--accent);
+}
+.card h3 {
+  color:var(--accent);
+  margin-bottom:12px;
+}
+.card p {color:var(--muted);margin:5px 0}
+.skills {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.skill {
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:11px 18px;
+  border-radius:9px;
+}
+.status {
+  display:inline-block;
+  color:#8bd5a9;
+  font-size:13px;
+  margin-top:15px;
+}
+.certificate-card {
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.certificate-icon {
+  font-size:38px;
+}
+.certificate-card .btn {
+  align-self:flex-start;
+  margin-top:10px;
+}
+.contact-box {
+  max-width:680px;
+  margin:auto;
+  text-align:center;
+}
+.contact-box p {margin:10px 0}
+footer {
+  border-top:1px solid var(--border);
+  padding:25px;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
+[dir="rtl"] body {font-family:Arial,sans-serif}
+[dir="rtl"] .hero-content {text-align:right}
+[dir="rtl"] .certificate-card .btn {align-self:flex-start}
+
+@media(max-width:750px) {
+  nav {padding:13px 0;align-items:flex-start}
+  .nav-links {gap:10px}
+  .nav-links a {font-size:11px}
+  .grid {grid-template-columns:1fr}
+  .hero {min-height:480px}
+  .section-title {font-size:27px}
+}
+@media(max-width:450px) {
+  nav {flex-direction:column}
+  .nav-links {justify-content:flex-start}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#home">IR.</a>
+
+<div class="nav-links">
+<a href="#about" data-en="About" data-ar="عني">About</a>
+<a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+<a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+<a href="#education" data-en="Education" data-ar="التعليم">Education</a>
+<a href="#certifications" data-en="Certificates" data-ar="الشهادات">Certificates</a>
+<a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+<button onclick="toggleLanguage()" id="langBtn">العربية</button>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+<div class="tag"
+data-en="COMPUTER SCIENCE STUDENT"
+data-ar="طالب علوم الحاسب">
+COMPUTER SCIENCE STUDENT
+</div>
+
+<h1>
+<span data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</span>
+<br>
+<span>Islam Reda Salem</span>
+</h1>
+
+<p
+data-en="A Computer Science student passionate about programming, technology and building useful digital projects. Always learning, improving and exploring new ideas."
+data-ar="طالب علوم حاسب مهتم بالبرمجة والتكنولوجيا وبناء المشاريع الرقمية المفيدة. أعمل باستمرار على تطوير مهاراتي واكتساب خبرات جديدة.">
+A Computer Science student passionate about programming, technology and building useful digital projects.
+</p>
+
+<div class="actions">
+<a class="btn" href="#projects"
+data-en="Explore My Projects"
+data-ar="استكشف مشاريعي">Explore My Projects</a>
+
+<a class="btn btn-outline" href="#contact"
+data-en="Contact Me"
+data-ar="تواصل معي">Contact Me</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<h2 class="section-title"
+data-en="About Me" data-ar="من أنا؟">About Me</h2>
+
+<p class="section-sub"
+data-en="A little introduction about myself."
+data-ar="نبذة مختصرة عني.">A little introduction about myself.</p>
+
+<div class="card">
+<p
+data-en="My name is Islam Reda Salem. I study at the Faculty of Computers and Information at Innovation University. I am interested in software development, problem solving and technology. My goal is to build strong programming skills and create useful real-world applications."
+data-ar="أنا إسلام رضا سالم، أدرس بكلية الحاسبات والمعلومات في جامعة الابتكار. أهتم بتطوير البرمجيات وحل المشكلات والتكنولوجيا. هدفي هو تطوير مهاراتي في البرمجة وإنشاء تطبيقات ومشاريع حقيقية مفيدة.">
+My name is Islam Reda Salem. I study at the Faculty of Computers and Information at Innovation University.
+</p>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+<h2 class="section-title"
+data-en="My Skills" data-ar="مهاراتي">My Skills</h2>
+
+<p class="section-sub"
+data-en="Technologies and areas I am learning."
+data-ar="التقنيات والمجالات التي أتعلمها.">
+Technologies and areas I am learning.
+</p>
+
+<div class="skills">
+<div class="skill">C++</div>
+<div class="skill">Programming Fundamentals</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">English</div>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+<h2 class="section-title"
+data-en="My Projects" data-ar="مشاريعي">My Projects</h2>
+
+<p class="section-sub"
+data-en="Some of my learning and development projects."
+data-ar="بعض مشاريعي التعليمية والتقنية.">
+Some of my learning and development projects.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Code & English Academy</h3>
+<p
+data-en="An educational platform concept designed to help learners study programming and English through structured levels, lessons and assessments."
+data-ar="منصة تعليمية تهدف إلى مساعدة المتعلمين على دراسة البرمجة واللغة الإنجليزية من خلال مستويات ودروس واختبارات منظمة.">
+An educational platform concept designed to help learners study programming and English.
+</p>
+<span class="status"
+data-en="● Student Project"
+data-ar="● مشروع طلابي">● Student Project</span>
+</div>
+
+<div class="card">
+<h3>3D Logic Gates Simulator</h3>
+<p
+data-en="An educational project focused on understanding digital logic gates and digital electronics through an interactive learning experience."
+data-ar="مشروع تعليمي يركز على فهم البوابات المنطقية والإلكترونيات الرقمية من خلال تجربة تعليمية تفاعلية.">
+An educational project focused on understanding digital logic gates.
+</p>
+<span class="status"
+data-en="● Student Project"
+data-ar="● مشروع طلابي">● Student Project</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+<h2 class="section-title"
+data-en="Education" data-ar="التعليم">Education</h2>
+
+<div class="card">
+<h3>Innovation University</h3>
+<p
+data-en="Faculty of Computers and Information"
+data-ar="كلية الحاسبات والمعلومات">
+Faculty of Computers and Information
+</p>
+<p
+data-en="Field of Study: Computer Science"
+data-ar="مجال الدراسة: علوم الحاسب">
+Field of Study: Computer Science
+</p>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+<div class="container">
+
+<h2 class="section-title"
+data-en="Certifications & Achievements"
+data-ar="الشهادات والإنجازات">
+Certifications & Achievements
+</h2>
+
+<p class="section-sub"
+data-en="Courses and certificates I have successfully completed."
+data-ar="الدورات والشهادات التي حصلت عليها.">
+Courses and certificates I have successfully completed.
+</p>
+
+<div class="grid">
+
+<div class="card certificate-card">
+<div class="certificate-icon">🏆</div>
+
+<h3>Computer Hardware Basics</h3>
+
+<p><strong data-en="Issued by:" data-ar="الجهة المانحة:">Issued by:</strong>
+Innovation University</p>
+
+<p>Cisco Networking Academy</p>
+
+<p>
+<strong data-en="Completion Date:"
+data-ar="تاريخ الإكمال:">Completion Date:</strong>
+05 December 2026
+</p>
+
+<p
+data-en="Successfully Completed"
+data-ar="تم إكمال الدورة بنجاح">
+Successfully Completed
+</p>
+
+<a class="btn" href="Computer_Hardware_Basics.pdf"
+target="_blank" rel="noopener"
+data-en="View Certificate ↗"
+data-ar="عرض الشهادة ↗">
+View Certificate ↗
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<div class="contact-box">
+
+<h2 class="section-title"
+data-en="Contact Me" data-ar="تواصل معي">Contact Me</h2>
+
+<p class="section-sub"
+data-en="Let's connect and discuss ideas and opportunities."
+data-ar="يسعدني التواصل لمناقشة الأفكار والفرص.">
+Let's connect and discuss ideas and opportunities.
+</p>
+
+<div class="card">
+<h3>Islam Reda Salem</h3>
+
+<p
+data-en="Computer Science Student | Innovation University"
+data-ar="طالب علوم الحاسب | جامعة الابتكار">
+Computer Science Student | Innovation University
+</p>
+
+<p>Email: your-email@example.com</p>
+<p>GitHub: github.com/your-username</p>
+
+<p
+data-en="Replace these example details with your real contact information."
+data-ar="استبدل البيانات التجريبية ببيانات التواصل الحقيقية الخاصة بك.">
+Replace these example details with your real contact information.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 Islam Reda Salem. All Rights Reserved.
+</footer>
+
+<script>
+let currentLang = "en";
+
+function toggleLanguage() {
+  currentLang = currentLang === "en" ? "ar" : "en";
+
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir =
+    currentLang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-en]").forEach(element => {
+    element.textContent = element.dataset[currentLang];
+  });
+
+  document.getElementById("langBtn").textContent =
+    currentLang === "en" ? "العربية" : "English";
+}
+</script>
+
+</body>
+</html>
