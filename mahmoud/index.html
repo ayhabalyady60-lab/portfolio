@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Mahmoud Mohamed Reda | Student Portfolio">
+<title>Mahmoud Mohamed Reda | Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--text:#f2f5ff;--muted:#a4b0c4;--accent:#55b9ff;--border:#263650}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.75 Arial,sans-serif}
+.container{width:min(1000px,90%);margin:auto}
+header{position:sticky;top:0;background:#080d18ed;border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:24px;font-weight:900;color:var(--accent);text-decoration:none}
+.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:9px;padding:10px 16px;background:var(--accent);color:#07111e;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.hero{min-height:480px;display:flex;align-items:center;padding:75px 0;background:radial-gradient(ellipse at 80% 20%,#14345755,transparent 55%)}
+.tag{display:inline-block;border:1px solid var(--border);border-radius:30px;padding:6px 14px;color:var(--accent);font-size:13px;margin-bottom:20px}
+h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin-bottom:20px}h1 span{color:var(--accent)}
+.hero p,.muted,.card p{color:var(--muted)}.hero p{max-width:680px;font-size:18px}
+section{padding:65px 0}.title{font-size:31px;margin-bottom:20px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:15px;padding:25px}
+.card h3{color:var(--accent);margin-bottom:10px}.card p+p{margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.info div{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:15px}.label{display:block;color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--border);padding:24px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:650px){nav{padding:12px 0;align-items:flex-start;flex-direction:column}.links{gap:12px}.grid,.info{grid-template-columns:1fr}.hero{min-height:400px}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav><a class="logo" href="#home">MMR.</a><div class="links"><a href="#about" data-en="About" data-ar="نبذة عني">About</a><a href="#project" data-en="Project" data-ar="المشروع">Project</a><a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a><button onclick="toggleLanguage()" id="lang">العربية</button></div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="container">
+<div class="tag" data-en="STUDENT PORTFOLIO" data-ar="ملف أعمال طالب">STUDENT PORTFOLIO</div>
+<h1><span data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</span><br>Mahmoud Mohamed Reda</h1>
+<p data-en="Welcome to my student portfolio. This page presents my academic identity and a collaborative hardware and software project." data-ar="مرحباً بك في ملف أعمالي الطلابي. تعرض هذه الصفحة بياناتي الأكاديمية ومشروعاً تعاونياً يجمع بين الهاردوير والسوفتوير.">Welcome to my student portfolio. This page presents my academic identity and a collaborative hardware and software project.</p>
+<div class="info"><div><span class="label" data-en="University ID" data-ar="الرقم الجامعي">University ID</span><strong>25030535</strong></div><div><span class="label" data-en="Portfolio" data-ar="ملف الأعمال">Portfolio</span><strong>Mahmoud Mohamed Reda</strong></div></div>
+</div></section>
+<section id="about"><div class="container"><h2 class="title" data-en="About Me" data-ar="نبذة عني">About Me</h2><div class="card"><p data-en="My name is Mahmoud Mohamed Reda. I am a student interested in learning technology through practical academic projects and teamwork." data-ar="أنا محمود محمد رضا. طالب مهتم بتعلم التكنولوجيا من خلال المشروعات الأكاديمية العملية والعمل الجماعي.">My name is Mahmoud Mohamed Reda. I am a student interested in learning technology through practical academic projects and teamwork.</p></div></div></section>
+<section id="project"><div class="container"><h2 class="title" data-en="Project" data-ar="المشروع">Project</h2><div class="card"><h3>Smart Attendance and Departure System</h3>
+<p data-en="A collaborative hardware and software project that uses an Arduino board and an RC522 RFID reader to identify registered RFID cards and record attendance or departure. The device provides feedback using a 16x2 LCD, LEDs and a buzzer, and rejects unregistered cards." data-ar="مشروع جماعي يجمع بين الهاردوير والسوفتوير، ويستخدم لوحة Arduino وقارئ RFID من نوع RC522 للتعرف على الكروت المسجلة وتسجيل الحضور أو الانصراف. يقدم الجهاز تأكيداً عبر شاشة LCD 16x2 ولمبات LED وجرس تنبيه، ويرفض الكروت غير المسجلة.">A collaborative hardware and software project that uses an Arduino board and an RC522 RFID reader to identify registered RFID cards and record attendance or departure. The device provides feedback using a 16x2 LCD, LEDs and a buzzer, and rejects unregistered cards.</p>
+<p data-en="Components: Arduino, RC522 RFID reader, RFID cards and key fobs, LCD 16x2, LEDs, buzzer, breadboard and jumper wires." data-ar="المكونات: Arduino، قارئ RC522 RFID، كروت وميداليات RFID، شاشة LCD 16x2، لمبات LED، جرس تنبيه، لوحة تجارب وأسلاك توصيل.">Components: Arduino, RC522 RFID reader, RFID cards and key fobs, LCD 16x2, LEDs, buzzer, breadboard and jumper wires.</p>
+<p data-en="Project duration: 2 weeks | Budget: EGP 700 | Related course: Physics" data-ar="مدة المشروع: أسبوعان | الميزانية: 700 جنيه مصري | المقرر المرتبط: الفيزياء">Project duration: 2 weeks | Budget: EGP 700 | Related course: Physics</p>
+<p data-en="Possible future improvement: adding automatic date and time recording." data-ar="تطوير مستقبلي مقترح: إضافة تسجيل تلقائي للتاريخ والوقت.">Possible future improvement: adding automatic date and time recording.</p>
+</div></div></section>
+<section id="contact"><div class="container"><h2 class="title" data-en="Contact" data-ar="التواصل">Contact</h2><div class="card"><p data-en="For academic or project-related communication, please use the contact details provided by the student." data-ar="للتواصل بخصوص الدراسة أو المشروعات، يُرجى استخدام بيانات التواصل التي يوفرها الطالب.">For academic or project-related communication, please use the contact details provided by the student.</p><p><span class="label">University ID</span><strong>25030535</strong></p></div></div></section>
+</main><footer>© <span id="year"></span> Mahmoud Mohamed Reda · Student Portfolio</footer>
+<script>
+let language='en';
+function toggleLanguage(){language=language==='en'?'ar':'en';document.documentElement.lang=language;document.documentElement.dir=language==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[language]);document.getElementById('lang').textContent=language==='en'?'العربية':'English'}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
