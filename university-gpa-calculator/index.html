@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="University GPA Calculator - Python Tkinter student project by Islam Reda Salem.">
-<title>University GPA Calculator | Islam Reda Salem</title>
+<meta name="description" content="University GPA Management System - Python Tkinter student project by Islam Reda Salem.">
+<title>University GPA Management System | Islam Reda Salem</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#080d18;color:#f2f5ff;font:16px/1.7 Arial,sans-serif}
 main{width:min(900px,92%);margin:60px auto}.tag{color:#55b9ff;letter-spacing:2px;font-size:13px}
@@ -16,17 +16,25 @@ table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;bord
 small{color:#8c9bb2}
 </style></head>
 <body><main>
-<span class="tag">PYTHON • TKINTER • DESKTOP APPLICATION</span>
-<h1>University GPA Calculator</h1>
-<p>A desktop application that calculates total marks, average, percentage, credit-hour-weighted GPA out of 4.0, and the overall letter grade.</p>
-<div class="card"><h2>Project Overview</h2>
-<ul><li>Student name and ID input.</li><li>Eight predefined university subjects.</li><li>Total marks out of 800, average, and percentage.</li><li>Weighted GPA using 21 credit hours.</li><li>Overall letter grade: A, B, C, D, or F.</li><li>Input validation and a Clear All button.</li></ul>
-</div>
-<div class="card"><h2>Subjects & Credit Hours</h2>
+<span class="tag">PYTHON • TKINTER • STUDENT MANAGEMENT</span>
+<h1>University GPA Management System</h1>
+<p>A desktop application for managing multiple students, storing their grades, and calculating each student's total marks, average, percentage, credit-hour-weighted GPA out of 4.0, and letter grade.</p>
+<div class="card"><h2>Project Features</h2>
+<ul>
+<li>Add multiple students with unique student IDs.</li>
+<li>Save each student's grades separately in a local JSON file.</li>
+<li>Select a student to view their grades and calculation results.</li>
+<li>Update student information or grades and delete student records.</li>
+<li>Use the Enter key to move automatically through all input fields.</li>
+<li>Validate missing, non-numeric, and out-of-range grades.</li>
+</ul></div>
+<div class="card"><h2>Subjects &amp; Credit Hours</h2>
 <table><tr><th>Subject</th><th>Hours</th></tr>
 <tr><td>Math 0</td><td>0</td></tr><tr><td>Math 1</td><td>3</td></tr><tr><td>Programming</td><td>3</td></tr><tr><td>Introduction to Computers</td><td>3</td></tr><tr><td>Physics</td><td>3</td></tr><tr><td>Entrepreneurship</td><td>3</td></tr><tr><td>Human Rights</td><td>3</td></tr><tr><td>English</td><td>3</td></tr></table>
-<p><small>Math 0 is included in the total and percentage but excluded from GPA because it has zero credit hours.</small></p></div>
-<div class="card"><h2>Run the Application</h2><p>Requires Python 3 with Tkinter support. Run <code>python main.py</code> in a desktop Python environment. Browser IDEs may not support Tkinter windows.</p>
+<p><small>Math 0 is included in total marks and percentage but excluded from GPA because it has zero credit hours. The GPA scale is an example and must be checked against the official university policy.</small></p></div>
+<div class="card"><h2>Run the Application</h2>
+<p>Requires Python 3 with Tkinter support. Run <code>python main.py</code> in a desktop Python environment. Browser IDEs may not support Tkinter windows.</p>
+<p>Student records are saved in <code>students.json</code> in the program's working directory. Keep this file to preserve the records.</p>
 <a class="button" href="main.py" download>Download Python Code</a>
 <a class="button secondary" href="README.md">Read README</a>
 <a class="button secondary" href="https://github.com/ayhabalyady60-lab/portfolio/tree/main/university-gpa-calculator" target="_blank" rel="noopener">View Source on GitHub</a>
