@@ -1,18 +1,18 @@
-# University GPA Calculator
+# University GPA Management System
 
-A Python desktop application built with **Tkinter** to calculate a student's total marks, average, percentage, weighted GPA (out of 4.0), and overall letter grade.
+A Python desktop application built with **Tkinter** to manage multiple students and calculate each student's total marks, average, percentage, weighted GPA (out of 4.0), and letter grade.
 
 ## Features
 
-- Student name and Student ID fields.
-- Eight predefined subjects.
-- Calculates total marks out of 800.
-- Calculates average mark out of 100 and overall percentage.
-- Calculates weighted GPA out of 4.0 using credit hours.
-- Displays an overall letter grade: A, B, C, D, or F.
+- Add multiple students using their name and unique Student ID.
+- Store each student's grades separately.
+- Select a student to view their saved information, grades, and results.
+- Update an existing student's information and grades.
+- Delete a student after confirmation.
+- Automatically save and load student records using a local JSON file.
+- Press **Enter** to move from the name field to the ID field and through all subject grade fields.
 - Validates missing, non-numeric, and out-of-range grades.
-- Clear All button to reset the form.
-- Arabic comments explain the main code sections.
+- Calculates total marks, average, percentage, credit-hour-weighted GPA, and letter grade.
 
 ## Subjects and Credit Hours
 
@@ -28,7 +28,7 @@ A Python desktop application built with **Tkinter** to calculate a student's tot
 | English | 3 |
 | **Total GPA Credit Hours** | **21** |
 
-Math 0 contributes to the total marks, average, and percentage, but is excluded from GPA because it has zero credit hours.
+Math 0 contributes to total marks, average, and percentage, but is excluded from GPA because it has zero credit hours.
 
 ## GPA Scale Used
 
@@ -45,18 +45,18 @@ Math 0 contributes to the total marks, average, and percentage, but is excluded 
 | 50–54 | 1.0 |
 | Below 50 | 0.0 |
 
-The weighted GPA formula is:
+Weighted GPA formula:
 
 `GPA = sum(grade points × credit hours) / total credit hours`
 
-Overall letter-grade mapping used by this project:
+Letter-grade mapping:
 - GPA ≥ 3.7: A
 - GPA ≥ 3.0: B
 - GPA ≥ 2.0: C
 - GPA ≥ 1.0: D
 - GPA < 1.0: F
 
-> **Important:** The GPA and letter-grade scales above are configurable example rules and have not been verified against an official university grading policy. Confirm the official scale before using results for academic decisions.
+> **Important:** The GPA and letter-grade scales are example rules and have not been verified against the university's official grading policy. Confirm the official scale before using results for academic decisions.
 
 ## Requirements
 
@@ -73,7 +73,11 @@ Overall letter-grade mapping used by this project:
 python main.py
 ```
 
-Tkinter opens a desktop window, so this application needs a Python environment that supports graphical windows. Many browser-based Python editors cannot display Tkinter windows.
+The application opens a desktop window. Browser-based Python editors may not support Tkinter windows.
+
+## Data Storage
+
+Student records are saved in `students.json` in the program's working directory. Keep this file to preserve saved student data. The file is created automatically when the first student is saved.
 
 ## Project Structure
 
@@ -81,7 +85,8 @@ Tkinter opens a desktop window, so this application needs a Python environment t
 university-gpa-calculator/
 ├── index.html
 ├── main.py
-└── README.md
+├── README.md
+└── students.json (created automatically)
 ```
 
 ## Author
