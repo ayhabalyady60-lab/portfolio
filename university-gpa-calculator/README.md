@@ -2,7 +2,7 @@
 
 A GPA calculator project with two versions:
 
-- **Browser app**: Arabic/English interface for student profiles, semester records, weighted semester and cumulative GPA, a GPA trend chart, target-GPA planning, editable course grades and credit hours, grading-scale settings, JSON backup import/export, CSV download, and print-to-PDF.
+- **Browser app**: Arabic/English interface for student profiles, semester records, weighted semester and cumulative GPA, a GPA trend chart, target-GPA planning with per-course planning, semester and course editing, a configurable retake policy, suggested courses from saved history, grading-scale settings, JSON backup import/export, CSV download, and print-to-PDF.
 - **Python desktop app**: Tkinter student manager with local JSON storage.
 
 ## Start the browser app
