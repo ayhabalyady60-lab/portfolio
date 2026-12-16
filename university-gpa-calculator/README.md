@@ -1,95 +1,44 @@
 # University GPA Management System
 
-A Python desktop application built with **Tkinter** to manage multiple students and calculate each student's total marks, average, percentage, weighted GPA (out of 4.0), and letter grade.
+A GPA calculator project with two versions:
 
-## Features
+- **Browser app**: Arabic/English interface for student profiles, semester records, weighted semester and cumulative GPA, a GPA trend chart, target-GPA planning with per-course planning, semester and course editing, a configurable retake policy, suggested courses from saved history, grading-scale settings, JSON backup import/export, CSV download, and print-to-PDF.
+- **Python desktop app**: Tkinter student manager with local JSON storage.
 
-- Add multiple students using their name and unique Student ID.
-- Store each student's grades separately.
-- Select a student to view their saved information, grades, and results.
-- Update an existing student's information and grades.
-- Delete a student after confirmation.
-- Automatically save and load student records using a local JSON file.
-- Press **Enter** to move from the name field to the ID field and through all subject grade fields.
-- Validates missing, non-numeric, and out-of-range grades.
-- Calculates total marks, average, percentage, credit-hour-weighted GPA, and letter grade.
+## Start the browser app
 
-## Subjects and Credit Hours
+Open [app.html](app.html) in a browser, or deploy this folder as a static website. The app needs no build step or third-party package.
 
-| Subject | Credit Hours |
-|---|---:|
-| Math 0 | 0 |
-| Math 1 | 3 |
-| Programming | 3 |
-| Introduction to Computers | 3 |
-| Physics | 3 |
-| Entrepreneurship | 3 |
-| Human Rights | 3 |
-| English | 3 |
-| **Total GPA Credit Hours** | **21** |
+Data is saved in the browser's local storage. Export a JSON backup to transfer records between devices. Automatic cross-device sync needs a configured cloud database and credentials; this version does not connect to one.
 
-Math 0 contributes to total marks, average, and percentage, but is excluded from GPA because it has zero credit hours.
+## Use the GPA calculator
 
-## GPA Scale Used
+1. Create a student profile and save it.
+2. Add a semester with its courses, credit hours, and marks out of 100.
+3. Check the semester GPA, cumulative GPA, credit totals, and trend chart.
+4. Set a target GPA and planned future credits to calculate the average GPA needed.
+5. Edit the grade thresholds in settings to match the current faculty regulations.
+6. Export a JSON backup, download CSV history, or use Print / PDF.
 
-| Mark | Grade Points |
-|---|---:|
-| 90–100 | 4.0 |
-| 85–89 | 3.7 |
-| 80–84 | 3.3 |
-| 75–79 | 3.0 |
-| 70–74 | 2.7 |
-| 65–69 | 2.3 |
-| 60–64 | 2.0 |
-| 55–59 | 1.7 |
-| 50–54 | 1.0 |
-| Below 50 | 0.0 |
+## Grading policy
 
-Weighted GPA formula:
+The bundled scale is an example based on the previous project and is not verified as the official Innovation University grading policy. Check the latest Faculty of Computing & Information Technology regulations and adjust the scale before relying on a result. Course credit hours are entered for each semester because they vary by course. The official faculty page states the program requires 145 credit hours for graduation: https://iu.edu.eg/academics/faculty-of-computer/
 
-`GPA = sum(grade points × credit hours) / total credit hours`
+## Python desktop version
 
-Letter-grade mapping:
-- GPA ≥ 3.7: A
-- GPA ≥ 3.0: B
-- GPA ≥ 2.0: C
-- GPA ≥ 1.0: D
-- GPA < 1.0: F
-
-> **Important:** The GPA and letter-grade scales are example rules and have not been verified against the university's official grading policy. Confirm the official scale before using results for academic decisions.
-
-## Requirements
-
-- Python 3
-- Tkinter (included with many standard Python installations)
-
-## Run the Project
-
-1. Download or clone this project folder.
-2. Open a terminal in the project folder.
-3. Run:
+Requires Python 3 with Tkinter support. Run:
 
 ```bash
 python main.py
 ```
 
-The application opens a desktop window. Browser-based Python editors may not support Tkinter windows.
+The desktop app uses `students.json` in its working directory and retains the original fixed eight-subject example.
 
-## Data Storage
-
-Student records are saved in `students.json` in the program's working directory. Keep this file to preserve saved student data. The file is created automatically when the first student is saved.
-
-## Project Structure
+## Files
 
 ```
-university-gpa-calculator/
-├── index.html
-├── main.py
-├── README.md
-└── students.json (created automatically)
+app.html     Browser GPA app
+index.html   Project landing page
+main.py      Tkinter desktop version
+README.md    Setup and policy notes
 ```
-
-## Author
-
-**Islam Reda Salem**  
-Computer Science Student — Innovation University

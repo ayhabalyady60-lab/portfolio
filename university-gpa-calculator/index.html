@@ -1,44 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="University GPA Management System - Python Tkinter student project by Islam Reda Salem.">
-<title>University GPA Management System | Islam Reda Salem</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A bilingual university GPA calculator with semester history, cumulative GPA, target planning, and data export.">
+<title>University GPA Calculator</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#080d18;color:#f2f5ff;font:16px/1.7 Arial,sans-serif}
-main{width:min(900px,92%);margin:60px auto}.tag{color:#55b9ff;letter-spacing:2px;font-size:13px}
-h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:12px 0}
-p,li{color:#aebbd0}.card{background:#111a2b;border:1px solid #263650;border-radius:16px;padding:24px;margin:22px 0}
-a.button{display:inline-block;background:#55b9ff;color:#07111e;text-decoration:none;font-weight:bold;padding:11px 17px;border-radius:9px;margin:8px 8px 0 0}
-a.secondary{background:transparent;border:1px solid #40516d;color:#f2f5ff}
-table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #263650}th{color:#55b9ff}
-small{color:#8c9bb2}
-</style></head>
-<body><main>
-<span class="tag">PYTHON • TKINTER • STUDENT MANAGEMENT</span>
-<h1>University GPA Management System</h1>
-<p>A desktop application for managing multiple students, storing their grades, and calculating each student's total marks, average, percentage, credit-hour-weighted GPA out of 4.0, and letter grade.</p>
-<div class="card"><h2>Project Features</h2>
-<ul>
-<li>Add multiple students with unique student IDs.</li>
-<li>Save each student's grades separately in a local JSON file.</li>
-<li>Select a student to view their grades and calculation results.</li>
-<li>Update student information or grades and delete student records.</li>
-<li>Use the Enter key to move automatically through all input fields.</li>
-<li>Validate missing, non-numeric, and out-of-range grades.</li>
-</ul></div>
-<div class="card"><h2>Subjects &amp; Credit Hours</h2>
-<table><tr><th>Subject</th><th>Hours</th></tr>
-<tr><td>Math 0</td><td>0</td></tr><tr><td>Math 1</td><td>3</td></tr><tr><td>Programming</td><td>3</td></tr><tr><td>Introduction to Computers</td><td>3</td></tr><tr><td>Physics</td><td>3</td></tr><tr><td>Entrepreneurship</td><td>3</td></tr><tr><td>Human Rights</td><td>3</td></tr><tr><td>English</td><td>3</td></tr></table>
-<p><small>Math 0 is included in total marks and percentage but excluded from GPA because it has zero credit hours. The GPA scale is an example and must be checked against the official university policy.</small></p></div>
-<div class="card"><h2>Run the Application</h2>
-<p>Requires Python 3 with Tkinter support. Run <code>python main.py</code> in a desktop Python environment. Browser IDEs may not support Tkinter windows.</p>
-<p>Student records are saved in <code>students.json</code> in the program's working directory. Keep this file to preserve the records.</p>
-<a class="button" href="main.py" download>Download Python Code</a>
-<a class="button secondary" href="README.md">Read README</a>
-<a class="button secondary" href="https://github.com/ayhabalyady60-lab/portfolio/tree/main/university-gpa-calculator" target="_blank" rel="noopener">View Source on GitHub</a>
-</div>
-<p><small>Created by Islam Reda Salem • Innovation University</small></p>
-<a class="button secondary" href="../">Back to Portfolio</a>
-</main></body></html>
+*{box-sizing:border-box}body{margin:0;background:#080d18;color:#f2f5ff;font:16px/1.7 Arial,sans-serif}main{width:min(900px,92%);margin:50px auto}.tag{color:#55b9ff;letter-spacing:2px;font-size:13px}h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:12px 0}p,li{color:#aebbd0}.card{background:#111a2b;border:1px solid #263650;border-radius:16px;padding:24px;margin:22px 0}a.button{display:inline-block;background:#55b9ff;color:#07111e;text-decoration:none;font-weight:bold;padding:11px 17px;border-radius:9px;margin:8px 8px 0 0}a.secondary{background:transparent;border:1px solid #40516d;color:#f2f5ff}.notice{color:#f5d68a}code{color:#bde5ff}
+</style></head><body><main>
+<span class="tag">ARABIC + ENGLISH • SEMESTER HISTORY • CUMULATIVE GPA</span>
+<h1>University GPA Calculator</h1>
+<p>A browser-based GPA calculator for managing student profiles and semester results. It calculates credit-weighted semester and cumulative GPAs, tracks progress, and helps plan a target GPA.</p>
+<div class="card"><h2>Features</h2><ul>
+<li>Arabic and English interface with responsive layout.</li><li>Student profiles, semester history, editable courses, marks and credit hours.</li>
+<li>Semester editing, plus course and credit-hour suggestions from saved semesters.</li><li>Semester and cumulative GPA with a progress chart and configurable retake calculation.</li><li>Target GPA planner with estimated grade guidance for planned courses.</li>
+<li>Editable grade scale, JSON backup import/export, CSV download, and print-to-PDF.</li>
+</ul><a class="button" href="app.html">Open GPA Calculator ↗</a><a class="button secondary" href="https://github.com/ayhabalyady60-lab/portfolio/tree/main/university-gpa-calculator">View Source on GitHub ↗</a></div>
+<div class="card"><h2>Data &amp; grading rules</h2><p>Browser data stays on this device unless you export a backup. Automatic cloud sync is not configured. The included grading scale is an example, not a confirmed university policy; adjust it to the current faculty regulations.</p><p class="notice">The Faculty of Computing &amp; Information Technology page lists 145 credit hours for graduation. Credit hours for individual courses should be entered from your study plan.</p><a class="button secondary" href="https://iu.edu.eg/academics/faculty-of-computer/" target="_blank" rel="noopener">Innovation University faculty page ↗</a></div>
+<div class="card"><h2>Python desktop version</h2><p>The original Tkinter application remains available. Run <code>python main.py</code> in a desktop Python installation with Tkinter.</p><a class="button secondary" href="main.py" download>Download Python Code</a><a class="button secondary" href="README.md">Read README</a></div>
+<p><small>University GPA Management System</small></p></main></body></html>
